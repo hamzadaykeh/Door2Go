@@ -1,0 +1,26 @@
+/* Sidebar */
+.sidebar {
+  width: 15%;
+  height: 100%;
+  position: fixed;
+  background-color: #1a1a1a; /* dark gray background */
+  color: #f1f1f1; /* light text color */
+  padding: 20px;
+  border-right: 1px solid #333; /* subtle border */
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sidebar * {
+  color: white !important;  /* Force all text & icons inside sidebar to be white */
+}
+
+
+.logo-container {
+  margin-bottom: 4rem;
+}
+
+.logo-container h1 {
+  margin-top: 1.3rem;
+}
